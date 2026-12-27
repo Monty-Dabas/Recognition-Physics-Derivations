@@ -2,7 +2,7 @@
 
 <!-- latest-research-navigation:start -->
 
-**Company vision — Selectrix Private Limited:** [A civilization beyond the seam — 27 cinematic scenes](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). Imagine the future of humanity when mathematics, physics, trust, AI, quantum computation, energy and the Relational Internet share a common foundation. A speculative long-horizon vision, separate from demonstrated results.
+**Company vision — Celextrix Private Limited:** [A coherence-based civilization — beyond the seam (27 cinematic scenes)](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). Imagine matter, energy, knowledge, intelligence and trust evolving together through a common relational foundation. A long-horizon cinematic vision reflecting the framework's scope, separate from demonstrated results.
 
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
 
