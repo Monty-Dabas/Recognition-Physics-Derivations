@@ -2,7 +2,7 @@
 
 <!-- latest-research-navigation:start -->
 
-**Company vision — Celextrix Private Limited:** [A coherence-based civilization — beyond the seam (27 cinematic scenes)](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). Imagine matter, energy, knowledge, intelligence and trust evolving together through a common relational foundation. A long-horizon cinematic vision reflecting the framework's scope, separate from demonstrated results.
+**Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Read the evidence as well as the future scenes.
 
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
 
