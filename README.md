@@ -2,6 +2,8 @@
 
 <!-- latest-research-navigation:start -->
 
+**Company vision — Selectrix Private Limited:** [A civilization beyond the seam — 27 cinematic scenes](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). Imagine the future of humanity when mathematics, physics, trust, AI, quantum computation, energy and the Relational Internet share a common foundation. A speculative long-horizon vision, separate from demonstrated results.
+
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
 
 - **[Zero is a cut (operator), not a primitive point](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/9fc2c2e1dd3600f430682b1e7c5db00dec936ecc/mp_gold/07_zero_as_cut_topology.md).** The first mathematical act is a typed distinction. Keep both the recognized and complementary channels, including the history that a visible return may conceal. See [EMK Cut Topology](https://github.com/Parveen117/Publications/blob/4f64de85e0a012a48f18ecc854f788bc5448c136/EMK_CUT_TOPOLOGY.md) and the [native construction order](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/9fc2c2e1dd3600f430682b1e7c5db00dec936ecc/operator_foundation/theory/NATIVE_PRIMITIVE_ORDER.md).
