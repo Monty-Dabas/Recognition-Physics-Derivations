@@ -1,6 +1,8 @@
 # Recognition Physics Derivations
 
 <!-- latest-research-navigation:start -->
+**[29 December — RCD complementary memory in the R46 port adapter](04-operator-evolution/r46-return-port/RETAINED_RESIDUAL.md).** Exact stationary-response residual identity on four frozen ideal resistor ladders: 152 of 160 counterfactual internal voltage changes leave the source-port reading identical; all 160 have positive complementary residual cost. [Exact replay](04-operator-evolution/r46-return-port/RETAINED_RESIDUAL.json). A diagnostic for future calibrated bench measurements, not a new physical experiment or interaction law.
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Explore the evidence and technology outlook.
 

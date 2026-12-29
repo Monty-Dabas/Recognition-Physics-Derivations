@@ -1,0 +1,997 @@
+{
+  "data_kind": "DECLARED_IDEAL_COMPONENT_FIXTURE_NOT_MEASUREMENTS",
+  "perturbation_count": 160,
+  "port_blind_count": 152,
+  "schema": "r46-retained-residual/1",
+  "settings": [
+    {
+      "controls": [
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 1,
+          "port_unchanged": false
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 1,
+          "port_unchanged": false
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 2,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 2,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 3,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 3,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 4,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 4,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 5,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 5,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 6,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 6,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 7,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 7,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 8,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 8,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 9,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 9,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 10,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 10,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 11,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 11,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 12,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 12,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 13,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 13,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 14,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 14,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 15,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 15,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 16,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 16,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 17,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 17,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 18,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 18,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "169/350000",
+          "node": 19,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "169/350000",
+          "node": 19,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "109/350000",
+          "node": 20,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "109/350000",
+          "node": 20,
+          "port_unchanged": true
+        }
+      ],
+      "id": "reference",
+      "port": "10374858126840603819445085520612739042294836/10374858126840612914392103249895118192685461",
+      "sections": 20
+    },
+    {
+      "controls": [
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 1,
+          "port_unchanged": false
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 1,
+          "port_unchanged": false
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 2,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 2,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 3,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 3,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 4,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 4,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 5,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 5,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 6,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 6,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 7,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 7,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 8,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 8,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 9,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 9,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 10,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 10,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 11,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 11,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 12,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 12,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 13,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 13,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 14,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 14,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 15,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 15,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 16,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 16,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 17,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 17,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 18,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 18,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "113/175000",
+          "node": 19,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "113/175000",
+          "node": 19,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "211/350000",
+          "node": 20,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "211/350000",
+          "node": 20,
+          "port_unchanged": true
+        }
+      ],
+      "id": "minus",
+      "port": "41464996203525045533524462371133267879486083984/103662490508812613833811155927833169698715209961",
+      "sections": 20
+    },
+    {
+      "controls": [
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 1,
+          "port_unchanged": false
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 1,
+          "port_unchanged": false
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 2,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 2,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 3,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 3,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 4,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 4,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 5,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 5,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 6,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 6,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 7,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 7,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 8,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 8,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 9,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 9,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 10,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 10,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 11,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 11,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 12,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 12,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 13,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 13,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 14,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 14,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 15,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 15,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 16,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 16,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 17,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 17,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 18,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 18,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "17/25000",
+          "node": 19,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "17/25000",
+          "node": 19,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "19/50000",
+          "node": 20,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "19/50000",
+          "node": 20,
+          "port_unchanged": true
+        }
+      ],
+      "id": "plus",
+      "port": "6821210254178712690070096368/5684341890639926034115342441",
+      "sections": 20
+    },
+    {
+      "controls": [
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 1,
+          "port_unchanged": false
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 1,
+          "port_unchanged": false
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 2,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 2,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 3,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 3,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 4,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 4,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 5,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 5,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 6,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 6,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 7,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 7,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 8,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 8,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 9,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 9,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 10,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 10,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 11,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 11,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 12,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 12,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 13,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 13,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 14,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 14,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 15,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 15,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 16,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 16,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 17,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 17,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 18,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 18,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2207/3850000",
+          "node": 19,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2207/3850000",
+          "node": 19,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "-1/100",
+          "energy_excess": "2599/7700000",
+          "node": 20,
+          "port_unchanged": true
+        },
+        {
+          "delta_v": "1/100",
+          "energy_excess": "2599/7700000",
+          "node": 20,
+          "port_unchanged": true
+        }
+      ],
+      "id": "third",
+      "port": "45180073854534912466226178807023136230857665759795190674128202660131232/40281578130310597868147636576452383131521686636191003964775887121587841",
+      "sections": 20
+    }
+  ],
+  "source_byte_sha256": "9e0e651caf1d7224239f0fe08f1e12ad7ea1abc7f3bc22b74cf75ec8a3b1d05b"
+}

@@ -1,0 +1,16 @@
+name: R46 retained complementary residual
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -B 04-operator-evolution/r46-return-port/retained_residual.py --self-test
+          python -B 04-operator-evolution/r46-return-port/retained_residual.py > /tmp/r46-retained.json
+          diff -u 04-operator-evolution/r46-return-port/RETAINED_RESIDUAL.json /tmp/r46-retained.json
