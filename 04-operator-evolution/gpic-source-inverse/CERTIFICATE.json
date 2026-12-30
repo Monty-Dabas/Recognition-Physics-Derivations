@@ -1,0 +1,68 @@
+{
+  "cases": {
+    "coincident_path": {
+      "edges": 2,
+      "normalized_masses": [
+        "2/7",
+        "1/14",
+        "9/14"
+      ],
+      "ordered_pair_inverses": 6,
+      "orthogonal_positive_edges": 0,
+      "vertices": 3
+    },
+    "marked_orthogonal_path": {
+      "edges": 2,
+      "normalized_masses": [
+        "1/14",
+        "9/14",
+        "2/7"
+      ],
+      "ordered_pair_inverses": 6,
+      "orthogonal_positive_edges": 1,
+      "vertices": 3
+    },
+    "mixed_complex_cycle": {
+      "edges": 5,
+      "normalized_masses": [
+        "1/30",
+        "2/15",
+        "3/10",
+        "8/15"
+      ],
+      "ordered_pair_inverses": 12,
+      "orthogonal_positive_edges": 1,
+      "vertices": 4
+    },
+    "negative_rephase_triangle": {
+      "edges": 3,
+      "normalized_masses": [
+        "1/6",
+        "2/3",
+        "1/6"
+      ],
+      "ordered_pair_inverses": 6,
+      "orthogonal_positive_edges": 0,
+      "vertices": 3
+    }
+  },
+  "checks": 1532,
+  "linear_collision": {
+    "different_edge_rho": [
+      "1",
+      "0"
+    ],
+    "identical_marked_powers": 8
+  },
+  "rest_probes": 230,
+  "schema": "GPIC-P4-exact-v1",
+  "scope": "finite rational-complex response inverse; not empirical source selection",
+  "source_git_blobs": {
+    "GPIC-P2": "65a603c5de7cb6df4812c50c2d0e6098099dffee",
+    "GPIC-P2-verifier": "589d2391112d3bf4b26548f77f70a32d8ee43ff2",
+    "GPIC-P3": "bf0a34320b3ba2f4a4616b49a6c8bda884149595",
+    "GPIC-P3-verifier": "6d8aef0599abd0ead9049bc8062e3aa4ffce0dfa",
+    "RCD": "031de9a841b90dd643bc93e3e60a2ae066ea8f9d",
+    "RCG": "81c0568a6662c13cd957f0ccd3255ab525c93c0d"
+  }
+}
