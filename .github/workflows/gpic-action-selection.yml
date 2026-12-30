@@ -1,0 +1,63 @@
+name: GPIC action selection
+on:
+  push:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-action-selection/**'
+      - '04-operator-evolution/gpic-phase/verify.py'
+      - '02-relational-response/NATIVE_INTERACTION_SOURCE_INVERSE.md'
+      - '02-relational-response/NATIVE_ACTION_SELECTION.md'
+      - '.github/workflows/gpic-action-selection.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-action-selection/**'
+      - '04-operator-evolution/gpic-phase/verify.py'
+      - '02-relational-response/NATIVE_INTERACTION_SOURCE_INVERSE.md'
+      - '02-relational-response/NATIVE_ACTION_SELECTION.md'
+      - '.github/workflows/gpic-action-selection.yml'
+permissions:
+  contents: read
+jobs:
+  exact-action:
+    name: Pinned SGC RCD RCG and exact action discrimination
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Checkout pinned SGC
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: 175640a51a5d20e56f7a59cc3df1abd0bcc677dc
+          path: pinned-sgc
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: papers/layered-shunya/GENERATOR_CLOSURE.md
+      - name: Checkout pinned RCD
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: fe7fd904a964be308641d2752cb1bcdb9eb5469c
+          path: pinned-rcd
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: papers/relational-cut-dynamics/THEOREM.md
+      - name: Checkout pinned RCG
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: c6d441444e28c83c5060cc1a952d15d643199ab4
+          path: pinned-rcg
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: papers/cut-recognition-generated-change/THEOREM.md
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Normal and optimized action replays
+        run: |
+          python -IB 04-operator-evolution/gpic-action-selection/verify.py --sgc-source pinned-sgc/papers/layered-shunya/GENERATOR_CLOSURE.md --rcd-source pinned-rcd/papers/relational-cut-dynamics/THEOREM.md --rcg-source pinned-rcg/papers/cut-recognition-generated-change/THEOREM.md --check
+          python -OIB 04-operator-evolution/gpic-action-selection/verify.py --sgc-source pinned-sgc/papers/layered-shunya/GENERATOR_CLOSURE.md --rcd-source pinned-rcd/papers/relational-cut-dynamics/THEOREM.md --rcg-source pinned-rcg/papers/cut-recognition-generated-change/THEOREM.md --check
