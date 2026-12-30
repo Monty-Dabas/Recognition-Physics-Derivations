@@ -5,6 +5,7 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -26,7 +27,16 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
+      - name: Classify applicability of historical native regression
+        id: scope
+        working-directory: extra-ideas
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PUSH_BEFORE_SHA: ${{ github.event.before }}
+        run: python3 .github/scripts/native_replay_scope.py
+
       - name: Checkout pinned canonical engine and source references
+        if: steps.scope.outputs.full_replay == 'true'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Parveen117/Recognition-Kernel-Framework
@@ -71,6 +81,7 @@ jobs:
             theorum/43_bilateral_jet_flow_recognition_capstone_theorem.md
 
       - name: Checkout pinned comparison references
+        if: steps.scope.outputs.full_replay == 'true'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Parveen117/Publications
@@ -92,17 +103,20 @@ jobs:
             papers/uncut-cut-measurement/NATIVE_RESPONSE_TENSOR_AND_CUT_LEDGER.md
 
       - name: Set up Python 3.12
+        if: steps.scope.outputs.full_replay == 'true'
         uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: '3.12'
 
       - name: Set up pinned Node runtime
+        if: steps.scope.outputs.full_replay == 'true'
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
           node-version: '24.19.0'
           package-manager-cache: false
 
       - name: Verify register, frozen evidence, branch ancestry and native applications
+        if: steps.scope.outputs.full_replay == 'true'
         run: |
           python -B extra-ideas/04-operator-evolution/verify_repository.py \
             --rkf-root rkf \

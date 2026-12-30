@@ -1,0 +1,36 @@
+name: GPIC directional return preservation
+on:
+  push:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-return-preservation/**'
+      - '02-relational-response/NATIVE_DIRECTIONAL_RETURN_PRESERVATION.md'
+      - '02-relational-response/NATIVE_COMMON_CAUSAL_GEOMETRY.md'
+      - '04-operator-evolution/gpic-common-causal-geometry/**'
+      - '.github/workflows/gpic-return-preservation.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-return-preservation/**'
+      - '02-relational-response/NATIVE_DIRECTIONAL_RETURN_PRESERVATION.md'
+      - '02-relational-response/NATIVE_COMMON_CAUSAL_GEOMETRY.md'
+      - '04-operator-evolution/gpic-common-causal-geometry/**'
+      - '.github/workflows/gpic-return-preservation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-return-preservation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Independently replay native source and both moment gates
+        run: |
+          python -IB 04-operator-evolution/gpic-return-preservation/verify.py --check
+          python -OIB 04-operator-evolution/gpic-return-preservation/verify.py --check
