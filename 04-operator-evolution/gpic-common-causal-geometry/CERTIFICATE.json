@@ -1,0 +1,183 @@
+{
+  "P8_native_reconstruction_checks": {
+    "actual Laurent unitarity": 1,
+    "actual central Laurent law": 1,
+    "actual mixed square": 1,
+    "actual nine shift support": 1,
+    "actual x Hermitian": 1,
+    "actual x square": 1,
+    "actual y Hermitian": 1,
+    "actual y square": 1,
+    "actual zero-phase identity": 1,
+    "reconstructed archived R35 jet": 2
+  },
+  "checks": {
+    "HS directional root defect bound": 245,
+    "Hermitian principal jets": 58,
+    "P8 helper blob": 1,
+    "P8 imported complex helper blob": 1,
+    "actual carrier dilation doubled directional jet": 24,
+    "actual carrier power doubled directional jet": 24,
+    "actual direct-sum Laurent inverse": 1,
+    "actual intrinsic mixed causal projector": 96,
+    "actual localized total norm": 6,
+    "actual mixed center identity": 1,
+    "actual nonzero reciprocal sector density exchange": 49,
+    "actual projector positive orthogonal": 96,
+    "actual projectors resolve full source": 48,
+    "all ordered returns commute": 3,
+    "dilation center identity": 1,
+    "dilation derivative product or dilation": 1,
+    "dilation derived count form": 1,
+    "dilation full Laurent unitarity": 1,
+    "directional scalar mismatch": 245,
+    "exact HS squared even defect": 245,
+    "exact actual detector fraction transfer": 36,
+    "exact address congruence": 21,
+    "finite probe gate equivalent to form equality": 49,
+    "full source mixer coefficient inverse": 25,
+    "general signed defect factorization": 245,
+    "genuine local mixer Hermitian": 1,
+    "genuine local mixer fails even preservation": 1,
+    "interpolation returns actual causal class": 5,
+    "intrinsic projector reduces signed pencil": 10,
+    "label-free return centrality gate": 6,
+    "local total generator exact skew under i": 49,
+    "marked coordinate return consistency": 63,
+    "maximal possible return graph component": 5,
+    "missing mixed probe nonunique positive form": 1,
+    "mixed jet full conjugacy": 2,
+    "mixed off-diagonal Laurent coefficient": 25,
+    "native mixing really off diagonal": 2,
+    "native normalized branch": 12,
+    "native regular carrier projector": 12,
+    "noncentral source negative gate": 1,
+    "opposite signed pseudoscalars": 1,
+    "opposite-phase pencils same even return": 1,
+    "orthogonality of independent classes": 25,
+    "pinned local blob 02-relational-response/NATIVE_ADAPTIVE_INTERACTION_GEOMETRY.md": 1,
+    "pinned local blob 02-relational-response/NATIVE_COMPLEMENTARY_RESPONSE_SELECTION.md": 1,
+    "pinned local blob 02-relational-response/NATIVE_CURVATURE_OBSERVER_R36.md": 1,
+    "pinned local blob 02-relational-response/NATIVE_ECHO_CLOCK_R39.md": 1,
+    "pinned local blob 02-relational-response/NATIVE_OPERATIONAL_CAUSAL_GEOMETRY.md": 1,
+    "pinned local blob 02-relational-response/NATIVE_PACKET_FLIGHT_R37.md": 1,
+    "pinned local blob 02-relational-response/NATIVE_RECOGNITION_INDUCED_GEOMETRY.md": 1,
+    "pinned local blob 02-relational-response/NATIVE_SIGNED_ENVELOPE_R35.md": 1,
+    "pinned local blob 02-relational-response/NATIVE_UNIVERSAL_SIGNAL_CONE_R38.md": 1,
+    "pinned local blob 04-operator-evolution/R17_NATIVE_INPUT.json": 1,
+    "pinned local blob 04-operator-evolution/R35_VERIFICATION.json": 1,
+    "pinned local blob 04-operator-evolution/gpic-causal-geometry/CERTIFICATE.json": 1,
+    "pinned local blob 04-operator-evolution/gpic-causal-geometry/verify.py": 1,
+    "pinned local blob 04-operator-evolution/gpic-phase/verify.py": 1,
+    "pinned local blob 04-operator-evolution/native_signed_envelope.cjs": 1,
+    "pinned upstream blob Publications/papers/cut-recognition-generated-change/THEOREM.md": 1,
+    "pinned upstream blob Publications/papers/layered-shunya/prime-gamma-flux/SHUNYA_SCALE_CORRELATION.md": 1,
+    "pinned upstream blob Publications/papers/layered-shunya/prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS.md": 1,
+    "pinned upstream blob Recognition-Kernel-Framework/calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md": 1,
+    "pointwise full Laurent transfer": 150,
+    "power center identity": 1,
+    "power derivative product or dilation": 1,
+    "power derived count form": 1,
+    "power full Laurent unitarity": 1,
+    "primitive class projection": 5,
+    "proper signed embedding": 2,
+    "rational native source mixer orthogonal": 1,
+    "rational separating probe found": 1,
+    "real ordered trace form": 170,
+    "recover original return operator from classes": 3,
+    "regular actual carriers": 12,
+    "return commutant partitions nonzero port": 49,
+    "return projectors resolve identity": 1,
+    "scalar-square polarized return": 58,
+    "sharp scaled pencil HS speed bound": 80,
+    "sharp scaled pencil operator norm square": 80,
+    "signed orientation cannot intertwine nonzero port": 4,
+    "source center identity": 1,
+    "source derivative product or dilation": 1,
+    "source derived count form": 1,
+    "source full Laurent unitarity": 1,
+    "two characteristic quadratic factors": 49,
+    "unequal branch square in non-Clifford target": 1
+  },
+  "exact_checks": 2449,
+  "local_source_blobs": {
+    "02-relational-response/NATIVE_ADAPTIVE_INTERACTION_GEOMETRY.md": "bf0a34320b3ba2f4a4616b49a6c8bda884149595",
+    "02-relational-response/NATIVE_COMPLEMENTARY_RESPONSE_SELECTION.md": "b69c700b7f8b6226470f0dc3e562d19f95c4203b",
+    "02-relational-response/NATIVE_CURVATURE_OBSERVER_R36.md": "715e54270950f02c8600ccf1c696770da5cfd029",
+    "02-relational-response/NATIVE_ECHO_CLOCK_R39.md": "d6961aa1148afb9bb70932b69ebc5bd4144dfd9e",
+    "02-relational-response/NATIVE_OPERATIONAL_CAUSAL_GEOMETRY.md": "9b1844047a12dbfc998c4dcf59a91ff21edd14ef",
+    "02-relational-response/NATIVE_PACKET_FLIGHT_R37.md": "a4b1c4bd0453233860344b345ccb7cf529149c40",
+    "02-relational-response/NATIVE_RECOGNITION_INDUCED_GEOMETRY.md": "6ba5ee9abffb25d1b21e0743d2f0bbdcc667e63c",
+    "02-relational-response/NATIVE_SIGNED_ENVELOPE_R35.md": "8276c1f95d540eb30afcf9ea8cd83cb75dc49ab0",
+    "02-relational-response/NATIVE_UNIVERSAL_SIGNAL_CONE_R38.md": "212eab3688c7e1b3ac6c2dd834201c1e1fe08597",
+    "04-operator-evolution/R17_NATIVE_INPUT.json": "f81b6dac7fcc751edab20f5c379aaa8086a41028",
+    "04-operator-evolution/R35_VERIFICATION.json": "cd0a3f2d0e1c738a736f2bd1ec1591dcee7aed7f",
+    "04-operator-evolution/gpic-causal-geometry/CERTIFICATE.json": "5109af78829d4ee1d4f347905fab7a633ace25a4",
+    "04-operator-evolution/gpic-causal-geometry/verify.py": "0a8707b0888cd2acde073026c4adda8d3d1b9b24",
+    "04-operator-evolution/gpic-phase/verify.py": "589d2391112d3bf4b26548f77f70a32d8ee43ff2",
+    "04-operator-evolution/native_signed_envelope.cjs": "25595f56da260b349e078f2753d06d43c2780afa"
+  },
+  "native_carrier_cases": 12,
+  "native_detector_cases": 36,
+  "native_source_comparisons": [
+    {
+      "Laurent_shifts": 9,
+      "source": "source",
+      "squared_radius": "1/2"
+    },
+    {
+      "Laurent_shifts": 25,
+      "source": "power",
+      "squared_radius": "2"
+    },
+    {
+      "Laurent_shifts": 9,
+      "source": "dilation",
+      "squared_radius": "2"
+    }
+  ],
+  "return_algebra_cases": {
+    "class_components": [
+      [
+        0,
+        4
+      ],
+      [
+        1
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3
+      ],
+      [
+        5
+      ]
+    ],
+    "port_direction_cases": 245,
+    "return_class_count": 5,
+    "sector_count": 7,
+    "separating_probe": [
+      "1",
+      "-40"
+    ],
+    "separating_values": [
+      "1601",
+      "6404",
+      "1522",
+      "3121",
+      "3044"
+    ],
+    "sharp_scaled_cases": 80
+  },
+  "scope": "finite exact algebra, actual archived Laurent source and synthetic controls; all-scale realization from written P8/P9 proofs, not physical calibration",
+  "theorem": "GPIC-P9",
+  "upstream_source_blobs": {
+    "Publications/papers/cut-recognition-generated-change/THEOREM.md": "81c0568a6662c13cd957f0ccd3255ab525c93c0d",
+    "Publications/papers/layered-shunya/prime-gamma-flux/SHUNYA_SCALE_CORRELATION.md": "ebd1064125105fbefae52b615a9372892c35c478",
+    "Publications/papers/layered-shunya/prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS.md": "3070bc546afe25514e9a1c7c63ce17bf00c3ae05",
+    "Recognition-Kernel-Framework/calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md": "ff32b4ed52bf9b29ab86c19ff091b7d08b285902"
+  }
+}

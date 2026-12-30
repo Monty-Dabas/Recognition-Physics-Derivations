@@ -1,0 +1,56 @@
+name: GPIC complementary causal geometry
+on:
+  push:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-common-causal-geometry/**'
+      - '02-relational-response/NATIVE_COMMON_CAUSAL_GEOMETRY.md'
+      - '02-relational-response/NATIVE_OPERATIONAL_CAUSAL_GEOMETRY.md'
+      - '04-operator-evolution/gpic-causal-geometry/**'
+      - '.github/workflows/gpic-common-causal-geometry.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-common-causal-geometry/**'
+      - '02-relational-response/NATIVE_COMMON_CAUSAL_GEOMETRY.md'
+      - '02-relational-response/NATIVE_OPERATIONAL_CAUSAL_GEOMETRY.md'
+      - '04-operator-evolution/gpic-causal-geometry/**'
+      - '.github/workflows/gpic-common-causal-geometry.yml'
+permissions:
+  contents: read
+jobs:
+  exact-common-causal-geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Checkout pinned complementary preservation and RCG
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: c6d441444e28c83c5060cc1a952d15d643199ab4
+          path: .p9-sources/Publications
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            papers/layered-shunya/prime-gamma-flux/SHUNYA_SCALE_CORRELATION.md
+            papers/layered-shunya/prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS.md
+            papers/cut-recognition-generated-change/THEOREM.md
+      - name: Checkout pinned adaptive EMK geometry
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 9d8bb664d4911aa371d081732b64eadb8802a426
+          path: .p9-sources/Recognition-Kernel-Framework
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Normal and optimized source-pinned common-geometry replays
+        run: |
+          python -IB 04-operator-evolution/gpic-common-causal-geometry/verify.py --check
+          python -OIB 04-operator-evolution/gpic-common-causal-geometry/verify.py --check
