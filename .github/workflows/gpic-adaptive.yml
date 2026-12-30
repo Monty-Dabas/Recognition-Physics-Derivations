@@ -1,0 +1,45 @@
+name: GPIC adaptive interaction
+on:
+  push:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-adaptive/**'
+      - '04-operator-evolution/gpic-phase/verify.py'
+      - '02-relational-response/NATIVE_SOURCE_SELECTED_PHASE_DYNAMICS.md'
+      - '02-relational-response/NATIVE_ADAPTIVE_INTERACTION_GEOMETRY.md'
+      - '.github/workflows/gpic-adaptive.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-adaptive/**'
+      - '04-operator-evolution/gpic-phase/verify.py'
+      - '02-relational-response/NATIVE_SOURCE_SELECTED_PHASE_DYNAMICS.md'
+      - '02-relational-response/NATIVE_ADAPTIVE_INTERACTION_GEOMETRY.md'
+      - '.github/workflows/gpic-adaptive.yml'
+permissions:
+  contents: read
+jobs:
+  exact-adaptive:
+    name: Pinned AEG and exact GPIC-P3 response checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Checkout pinned adaptive EMK theorem
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 9d8bb664d4911aa371d081732b64eadb8802a426
+          path: pinned-aeg
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Normal and optimized exact replays
+        run: |
+          python -IB 04-operator-evolution/gpic-adaptive/verify.py --aeg-source pinned-aeg/calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md --check
+          python -OIB 04-operator-evolution/gpic-adaptive/verify.py --aeg-source pinned-aeg/calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md --check

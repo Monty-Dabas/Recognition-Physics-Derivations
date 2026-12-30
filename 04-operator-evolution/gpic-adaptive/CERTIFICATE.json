@@ -1,0 +1,134 @@
+{
+  "cases": {
+    "cycle_coincident": {
+      "hidden_dimension": 0,
+      "next_defect_ranks": [
+        0
+      ],
+      "retained_ranks": [
+        4
+      ],
+      "spectral_ranks": [
+        1,
+        2,
+        1
+      ]
+    },
+    "cycle_negative": {
+      "hidden_dimension": 4,
+      "next_defect_ranks": [
+        4,
+        0
+      ],
+      "retained_ranks": [
+        4,
+        8
+      ],
+      "spectral_ranks": [
+        2,
+        4,
+        2
+      ]
+    },
+    "cycle_nonreal": {
+      "hidden_dimension": 4,
+      "next_defect_ranks": [
+        4,
+        0
+      ],
+      "retained_ranks": [
+        4,
+        8
+      ],
+      "spectral_ranks": [
+        2,
+        4,
+        2
+      ]
+    },
+    "cycle_orthogonal": {
+      "hidden_dimension": 4,
+      "next_defect_ranks": [
+        4,
+        0
+      ],
+      "retained_ranks": [
+        4,
+        8
+      ],
+      "spectral_ranks": [
+        2,
+        4,
+        2
+      ]
+    },
+    "path_coincident": {
+      "hidden_dimension": 0,
+      "next_defect_ranks": [
+        0
+      ],
+      "retained_ranks": [
+        3
+      ],
+      "spectral_ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    "path_mixed": {
+      "hidden_dimension": 3,
+      "next_defect_ranks": [
+        2,
+        1,
+        0
+      ],
+      "retained_ranks": [
+        3,
+        5,
+        6
+      ],
+      "spectral_ranks": [
+        2,
+        2,
+        2
+      ]
+    },
+    "path_unequal_mass": {
+      "hidden_dimension": 3,
+      "next_defect_ranks": [
+        2,
+        1,
+        0
+      ],
+      "retained_ranks": [
+        3,
+        5,
+        6
+      ],
+      "spectral_ranks": null
+    }
+  },
+  "checks": 507,
+  "odd_order_collision": [
+    [
+      "1",
+      "2",
+      "5",
+      "14"
+    ],
+    [
+      "1",
+      "2",
+      "5",
+      "15"
+    ]
+  ],
+  "schema": "GPIC-P3-exact-v1",
+  "scope": "finite rational-complex controls, not empirical physical-law selection",
+  "source_git_blobs": {
+    "AEG": "ff32b4ed52bf9b29ab86c19ff091b7d08b285902",
+    "GPIC-P2": "65a603c5de7cb6df4812c50c2d0e6098099dffee",
+    "GPIC-P2-verifier": "589d2391112d3bf4b26548f77f70a32d8ee43ff2"
+  }
+}
