@@ -1,0 +1,58 @@
+name: GPIC source inverse
+on:
+  push:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-source-inverse/**'
+      - '04-operator-evolution/gpic-phase/verify.py'
+      - '04-operator-evolution/gpic-adaptive/verify.py'
+      - '02-relational-response/NATIVE_SOURCE_SELECTED_PHASE_DYNAMICS.md'
+      - '02-relational-response/NATIVE_ADAPTIVE_INTERACTION_GEOMETRY.md'
+      - '02-relational-response/NATIVE_INTERACTION_SOURCE_INVERSE.md'
+      - '.github/workflows/gpic-source-inverse.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-source-inverse/**'
+      - '04-operator-evolution/gpic-phase/verify.py'
+      - '04-operator-evolution/gpic-adaptive/verify.py'
+      - '02-relational-response/NATIVE_SOURCE_SELECTED_PHASE_DYNAMICS.md'
+      - '02-relational-response/NATIVE_ADAPTIVE_INTERACTION_GEOMETRY.md'
+      - '02-relational-response/NATIVE_INTERACTION_SOURCE_INVERSE.md'
+      - '.github/workflows/gpic-source-inverse.yml'
+permissions:
+  contents: read
+jobs:
+  exact-inverse:
+    name: Pinned RCG/RCD and nonlinear source inverse
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Checkout pinned recognition innovation
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: c6d441444e28c83c5060cc1a952d15d643199ab4
+          path: pinned-rcg
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: papers/cut-recognition-generated-change/THEOREM.md
+      - name: Checkout pinned relational cut dynamics
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: fe7fd904a964be308641d2752cb1bcdb9eb5469c
+          path: pinned-rcd
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: papers/relational-cut-dynamics/THEOREM.md
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Normal and optimized exact replays
+        run: |
+          python -IB 04-operator-evolution/gpic-source-inverse/verify.py --rcg-source pinned-rcg/papers/cut-recognition-generated-change/THEOREM.md --rcd-source pinned-rcd/papers/relational-cut-dynamics/THEOREM.md --check
+          python -OIB 04-operator-evolution/gpic-source-inverse/verify.py --rcg-source pinned-rcg/papers/cut-recognition-generated-change/THEOREM.md --rcd-source pinned-rcd/papers/relational-cut-dynamics/THEOREM.md --check
