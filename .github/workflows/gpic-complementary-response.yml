@@ -1,0 +1,65 @@
+name: GPIC complementary response selection
+on:
+  push:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-complementary-response/**'
+      - '02-relational-response/NATIVE_COMPLEMENTARY_RESPONSE_SELECTION.md'
+      - '02-relational-response/NATIVE_ACTION_SELECTION.md'
+      - '.github/workflows/gpic-complementary-response.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-complementary-response/**'
+      - '02-relational-response/NATIVE_COMPLEMENTARY_RESPONSE_SELECTION.md'
+      - '02-relational-response/NATIVE_ACTION_SELECTION.md'
+      - '.github/workflows/gpic-complementary-response.yml'
+permissions:
+  contents: read
+jobs:
+  exact-complementary-response:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Checkout pinned layered Shunya, SCE, SSC and SSFT
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: e8d02901bf227b20e96e167fe37195ba4b86735d
+          path: pinned-layered
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            papers/layered-shunya/THEOREM.md
+            papers/layered-shunya/shunya-change-equivalence/THEOREM.md
+            papers/layered-shunya/prime-gamma-flux/SHUNYA_SCALE_CORRELATION.md
+            papers/layered-shunya/prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS.md
+      - name: Checkout pinned RCG
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: c6d441444e28c83c5060cc1a952d15d643199ab4
+          path: pinned-rcg
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: papers/cut-recognition-generated-change/THEOREM.md
+      - name: Checkout pinned RCD
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: fe7fd904a964be308641d2752cb1bcdb9eb5469c
+          path: pinned-rcd
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: papers/relational-cut-dynamics/THEOREM.md
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Normal and optimized source-pinned replays
+        run: |
+          common=(--layered-source pinned-layered/papers/layered-shunya/THEOREM.md --sce-source pinned-layered/papers/layered-shunya/shunya-change-equivalence/THEOREM.md --ssc-source pinned-layered/papers/layered-shunya/prime-gamma-flux/SHUNYA_SCALE_CORRELATION.md --ssft-source pinned-layered/papers/layered-shunya/prime-gamma-flux/SHUNYA_SOURCE_FAITHFULNESS.md --rcg-source pinned-rcg/papers/cut-recognition-generated-change/THEOREM.md --rcd-source pinned-rcd/papers/relational-cut-dynamics/THEOREM.md --check)
+          python -IB 04-operator-evolution/gpic-complementary-response/verify.py "${common[@]}"
+          python -OIB 04-operator-evolution/gpic-complementary-response/verify.py "${common[@]}"
