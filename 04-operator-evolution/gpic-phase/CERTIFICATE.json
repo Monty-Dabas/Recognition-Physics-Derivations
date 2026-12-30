@@ -1,0 +1,80 @@
+{
+  "cases": {
+    "coincident": {
+      "cycle_product": [
+        "1",
+        "0"
+      ],
+      "edge_overlap_squared": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "leakage_squared": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "nonreal": {
+      "cycle_product": [
+        "0",
+        "144/625"
+      ],
+      "edge_overlap_squared": [
+        "9/25",
+        "16/25",
+        "16/25",
+        "9/25"
+      ],
+      "leakage_squared": [
+        "128/25",
+        "4",
+        "72/25",
+        "4"
+      ]
+    },
+    "orthogonal_edge": {
+      "cycle_product": [
+        "0",
+        "0"
+      ],
+      "edge_overlap_squared": [
+        "0",
+        "1",
+        "0",
+        "1"
+      ],
+      "leakage_squared": [
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    "real_negative": {
+      "cycle_product": [
+        "-144/625",
+        "0"
+      ],
+      "edge_overlap_squared": [
+        "9/25",
+        "16/25",
+        "16/25",
+        "9/25"
+      ],
+      "leakage_squared": [
+        "128/25",
+        "4",
+        "72/25",
+        "4"
+      ]
+    }
+  },
+  "checks": 197,
+  "rcd_source_git_blob": "031de9a841b90dd643bc93e3e60a2ae066ea8f9d",
+  "schema": "GPIC-P2-exact-v1",
+  "scope": "finite rational source controls; not physical validation"
+}

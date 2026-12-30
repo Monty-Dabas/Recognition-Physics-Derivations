@@ -1,0 +1,36 @@
+name: GPIC source-selected phase
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  exact-phase:
+    name: Pinned RCD and exact GPIC-P2 checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout physics derivations
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Checkout pinned relational cut dynamics theorem
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Parveen117/Publications
+          ref: fe7fd904a964be308641d2752cb1bcdb9eb5469c
+          path: pinned-rcd
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: papers/relational-cut-dynamics/THEOREM.md
+      - name: Set up Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Verify exact controls and source identity
+        run: python -IB 04-operator-evolution/gpic-phase/verify.py --rcd-source pinned-rcd/papers/relational-cut-dynamics/THEOREM.md --check
