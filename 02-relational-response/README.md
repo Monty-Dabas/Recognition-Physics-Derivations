@@ -4,6 +4,10 @@ Source: the section of that name in [4ways.tex](../4ways.tex). [source-excerpt.t
 
 Current navigation: [R1–R45 results and branch/CI status](../CURRENT_STATUS.md), [current manifest](../CURRENT_MANIFEST.json), and [live native CI](https://github.com/Parveen117/extra-ideas/actions/workflows/certificates.yml). The R38 working note is integrated as historical context; its target is superseded by the certified R38 proof below. Frozen source documents and certificates retain their recorded bytes.
 
+## GPIC-P1 — Generative physics: ordered phase recognition (written draft)
+
+[NATIVE_GENERATIVE_PHASE_RECOGNITION.md](NATIVE_GENERATIVE_PHASE_RECOGNITION.md) specializes the [GPIC-1 phase-selected symmetry theorem](https://github.com/Parveen117/Publications/blob/faed7861eb1918828832656f45d41d1c42bd9f71/papers/generative-physics-invariant-change/THEOREM.md) using R42's complete process record, R30's ordered returns and the existing matching calculus. It develops a source-screening rule, exact native Cayley path comparison, minimal fundamental-cycle phase record, rational equal-spectrum controls and a one-sided error-certified branch test. The graph, coherent reference and actual interaction law remain declared or open. No new R-number or certificate is claimed; preserve R1–R46 unchanged.
+
 ## R46 native return port and physical probe mapping
 
 [NATIVE_RETURN_PORT_R46.md](NATIVE_RETURN_PORT_R46.md) reuses RKF R2 and Publications NI/CR to realize the return coefficient through a positive finite-path target and an explicit ideal electrical port. The component control law, independent node/power checks, finite-tail bounds and tolerance intervals make the earlier third-probe prediction operational. The constructed fixture is not laboratory evidence or a new fundamental constant.
