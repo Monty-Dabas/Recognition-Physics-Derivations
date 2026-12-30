@@ -1,0 +1,261 @@
+{
+  "cases": {
+    "A": {
+      "det_F": "9216/625",
+      "eigenvalues": [
+        "0",
+        "4",
+        "8"
+      ],
+      "hidden_profile": [
+        4
+      ],
+      "loop": "-144/625",
+      "memory": 4,
+      "moving": {
+        "extra_after_y_dy": 7,
+        "fixed": [
+          4,
+          8,
+          12,
+          16
+        ],
+        "gauge": [
+          4,
+          8,
+          12,
+          16
+        ],
+        "minor_15": "169869312/390625",
+        "tracking": [
+          4,
+          8,
+          11,
+          15
+        ]
+      },
+      "node_local": 4,
+      "profile": [
+        4,
+        8
+      ],
+      "sharp_lower": 2,
+      "spectral_ranks": [
+        2,
+        4,
+        2
+      ]
+    },
+    "B": {
+      "det_F": "-4608*I/625",
+      "eigenvalues": [
+        "0",
+        "4",
+        "8"
+      ],
+      "hidden_profile": [
+        4
+      ],
+      "loop": "144*I/625",
+      "memory": 4,
+      "moving": {
+        "extra_after_y_dy": 7,
+        "fixed": [
+          4,
+          8,
+          12,
+          16
+        ],
+        "gauge": [
+          4,
+          8,
+          12,
+          16
+        ],
+        "minor_15": "-180486144/390625 - 270729216*I/390625",
+        "tracking": [
+          4,
+          8,
+          11,
+          15
+        ]
+      },
+      "node_local": 4,
+      "profile": [
+        4,
+        8
+      ],
+      "sharp_lower": 2,
+      "spectral_ranks": [
+        2,
+        4,
+        2
+      ]
+    },
+    "coincident": {
+      "eigenvalues": [
+        "0",
+        "4",
+        "8"
+      ],
+      "hidden_profile": [
+        0
+      ],
+      "memory": 0,
+      "node_local": 0,
+      "profile": [
+        4
+      ],
+      "sharp_lower": 0,
+      "spectral_ranks": [
+        1,
+        2,
+        1
+      ]
+    },
+    "disconnected": {
+      "eigenvalues": [
+        "0",
+        "6"
+      ],
+      "hidden_profile": [
+        2
+      ],
+      "memory": 2,
+      "node_local": 2,
+      "profile": [
+        5,
+        7
+      ],
+      "sharp_lower": 2,
+      "spectral_ranks": [
+        4,
+        3
+      ]
+    },
+    "late_observer_jet_ranks": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "mixed": {
+      "eigenvalues": [
+        "0",
+        "2",
+        "6"
+      ],
+      "hidden_profile": [
+        2,
+        3
+      ],
+      "memory": 3,
+      "node_local": 3,
+      "profile": [
+        3,
+        5,
+        6
+      ],
+      "sharp_lower": 2,
+      "spectral_ranks": [
+        2,
+        2,
+        2
+      ]
+    },
+    "orthogonal": {
+      "eigenvalues": [
+        "0",
+        "4",
+        "8"
+      ],
+      "hidden_profile": [
+        4
+      ],
+      "memory": 4,
+      "node_local": 4,
+      "profile": [
+        4,
+        8
+      ],
+      "sharp_lower": 2,
+      "spectral_ranks": [
+        2,
+        4,
+        2
+      ]
+    },
+    "parallel_opposites": {
+      "eigenvalues": [
+        "0",
+        "4",
+        "8"
+      ],
+      "hidden_profile": [
+        2,
+        3
+      ],
+      "memory": 3,
+      "node_local": 4,
+      "profile": [
+        4,
+        6,
+        7
+      ],
+      "sharp_lower": 2,
+      "spectral_ranks": [
+        2,
+        3,
+        2
+      ]
+    },
+    "sharp_weighted": {
+      "eigenvalues": [
+        "0",
+        "1"
+      ],
+      "hidden_profile": [
+        2
+      ],
+      "memory": 2,
+      "node_local": 4,
+      "profile": [
+        4,
+        6
+      ],
+      "sharp_lower": 2,
+      "spectral_ranks": [
+        2,
+        4
+      ]
+    },
+    "unequal_mass": {
+      "hidden_profile": [
+        2,
+        3
+      ],
+      "memory": 3,
+      "node_local": 3,
+      "profile": [
+        3,
+        5,
+        6
+      ],
+      "sharp_lower": 2
+    }
+  },
+  "checks": 258,
+  "expected_source_blobs": {
+    "02-relational-response/NATIVE_ADAPTIVE_INTERACTION_GEOMETRY.md": "bf0a34320b3ba2f4a4616b49a6c8bda884149595",
+    "02-relational-response/NATIVE_SOURCE_SELECTED_PHASE_DYNAMICS.md": "65a603c5de7cb6df4812c50c2d0e6098099dffee",
+    "04-operator-evolution/gpic-adaptive/CERTIFICATE.json": "8a2a8e80d5c859bd8f294d10e200a2469e5a8ff6",
+    "04-operator-evolution/gpic-adaptive/verify.py": "6d8aef0599abd0ead9049bc8062e3aa4ffce0dfa",
+    "04-operator-evolution/gpic-phase/CERTIFICATE.json": "d286e1d2ef078558b3d8dcec4f2fd2399c938cf9",
+    "04-operator-evolution/gpic-phase/verify.py": "589d2391112d3bf4b26548f77f70a32d8ee43ff2"
+  },
+  "schema": "GPIC-P3-supplement-v1",
+  "scope": "Finite exact controls for written theorems"
+}
