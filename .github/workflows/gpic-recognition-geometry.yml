@@ -1,0 +1,67 @@
+name: GPIC recognition-induced geometry
+on:
+  push:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-recognition-geometry/**'
+      - '02-relational-response/NATIVE_RECOGNITION_INDUCED_GEOMETRY.md'
+      - '02-relational-response/NATIVE_COMPLEMENTARY_RESPONSE_SELECTION.md'
+      - '02-relational-response/NATIVE_SOURCE_SELECTED_PHASE_DYNAMICS.md'
+      - '02-relational-response/OBSERVER_METRIC_FOUNDATION_R12.md'
+      - '04-operator-evolution/gpic-phase/verify.py'
+      - '.github/workflows/gpic-recognition-geometry.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - '04-operator-evolution/gpic-recognition-geometry/**'
+      - '02-relational-response/NATIVE_RECOGNITION_INDUCED_GEOMETRY.md'
+      - '02-relational-response/NATIVE_COMPLEMENTARY_RESPONSE_SELECTION.md'
+      - '02-relational-response/NATIVE_SOURCE_SELECTED_PHASE_DYNAMICS.md'
+      - '02-relational-response/OBSERVER_METRIC_FOUNDATION_R12.md'
+      - '04-operator-evolution/gpic-phase/verify.py'
+      - '.github/workflows/gpic-recognition-geometry.yml'
+permissions:
+  contents: read
+jobs:
+  exact-recognition-geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Checkout pinned SCE
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: e8d02901bf227b20e96e167fe37195ba4b86735d
+          path: pinned-sce
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: papers/layered-shunya/shunya-change-equivalence/THEOREM.md
+      - name: Checkout pinned RCG
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Publications
+          ref: c6d441444e28c83c5060cc1a952d15d643199ab4
+          path: pinned-rcg
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: papers/cut-recognition-generated-change/THEOREM.md
+      - name: Checkout pinned AEG
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 9d8bb664d4911aa371d081732b64eadb8802a426
+          path: pinned-aeg
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Normal and optimized exact source metric replay
+        run: |
+          common=(--sce-source pinned-sce/papers/layered-shunya/shunya-change-equivalence/THEOREM.md --rcg-source pinned-rcg/papers/cut-recognition-generated-change/THEOREM.md --aeg-source pinned-aeg/calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md --check)
+          python -IB 04-operator-evolution/gpic-recognition-geometry/verify.py "${common[@]}"
+          python -OIB 04-operator-evolution/gpic-recognition-geometry/verify.py "${common[@]}"
