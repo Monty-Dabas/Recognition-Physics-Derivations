@@ -1,0 +1,370 @@
+{
+  "cases": {
+    "directional_packet_carriers": 24,
+    "graph_ordered_pairs": 334,
+    "recognition_compression_cases": 336,
+    "velocity_inverse_and_ratio_cases": 471
+  },
+  "checks": {
+    "actual Laurent unitarity": 1,
+    "actual branch idempotent": 24,
+    "actual branch rank": 24,
+    "actual central Laurent law": 1,
+    "actual mixed square": 1,
+    "actual nine shift support": 1,
+    "actual normalized carrier cuts": 24,
+    "actual x Hermitian": 1,
+    "actual x square": 1,
+    "actual y Hermitian": 1,
+    "actual y square": 1,
+    "actual zero-phase identity": 1,
+    "comparison average jets": 24,
+    "comparison weights nonnegative": 24,
+    "compressed equality iff no leakage": 336,
+    "compression square deficit": 336,
+    "conformal form null constraints rank five": 1,
+    "direction ratio squared": 440,
+    "exact corrector equation": 48,
+    "finite error budget below quarter": 24,
+    "finite localization ratio": 24,
+    "full multidirectional Laurent remainder": 24,
+    "full residual jets vanish": 24,
+    "general Gram determinant": 1,
+    "general scalar square not forced": 1,
+    "general trace metric positive": 1,
+    "graph first lower powers zero": 334,
+    "graph positive first Taylor numerator": 334,
+    "inverse switch point": 1,
+    "inverse velocity branch": 62,
+    "inverse zero phase branches": 1,
+    "normalized null ray": 16,
+    "null form unique ray witness": 1,
+    "radial direction factor x": 440,
+    "radial direction factor y": 440,
+    "recognition rational frame orthogonal": 1,
+    "reconstructed archived R35 jet": 2,
+    "regular disk margin": 440,
+    "regular strict velocity disk": 24,
+    "regular two-coordinate rational branch": 24,
+    "separate low and high branches": 31,
+    "source blob 02-relational-response/NATIVE_ADAPTIVE_INTERACTION_GEOMETRY.md": 1,
+    "source blob 02-relational-response/NATIVE_CURVATURE_OBSERVER_R36.md": 1,
+    "source blob 02-relational-response/NATIVE_ECHO_CLOCK_R39.md": 1,
+    "source blob 02-relational-response/NATIVE_PACKET_FLIGHT_R37.md": 1,
+    "source blob 02-relational-response/NATIVE_RECOGNITION_INDUCED_GEOMETRY.md": 1,
+    "source blob 02-relational-response/NATIVE_SIGNED_ENVELOPE_R35.md": 1,
+    "source blob 02-relational-response/NATIVE_UNIVERSAL_SIGNAL_CONE_R38.md": 1,
+    "source blob 04-operator-evolution/R17_NATIVE_INPUT.json": 1,
+    "source blob 04-operator-evolution/R35_VERIFICATION.json": 1,
+    "source blob 04-operator-evolution/gpic-phase/verify.py": 1,
+    "source blob 04-operator-evolution/native_signed_envelope.cjs": 1,
+    "trace Gram": 336,
+    "two-direction actual branch jet": 48
+  },
+  "exact_checks": 3935,
+  "packet_controls": [
+    {
+      "branch": 1,
+      "carrier": [
+        "2/55",
+        "2/71"
+      ],
+      "factor_mass": "1730007488459157478199800853/4051545022517062948300800",
+      "velocity": [
+        "2255/4036",
+        "71/164"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "2/55",
+        "2/71"
+      ],
+      "factor_mass": "877336615550000730492230003/2025772511258531474150400",
+      "velocity": [
+        "-2255/4036",
+        "-71/164"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "-2/55",
+        "2/71"
+      ],
+      "factor_mass": "399121941017486730082882591/675257503752843824716800",
+      "velocity": [
+        "-2255/4036",
+        "71/164"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "-2/55",
+        "2/71"
+      ],
+      "factor_mass": "2417574607303758574506005993/4051545022517062948300800",
+      "velocity": [
+        "2255/4036",
+        "-71/164"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "2/55",
+        "-2/71"
+      ],
+      "factor_mass": "2417574607303758574506005993/4051545022517062948300800",
+      "velocity": [
+        "2255/4036",
+        "-71/164"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "2/55",
+        "-2/71"
+      ],
+      "factor_mass": "399121941017486730082882591/675257503752843824716800",
+      "velocity": [
+        "-2255/4036",
+        "71/164"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "-2/55",
+        "-2/71"
+      ],
+      "factor_mass": "877336615550000730492230003/2025772511258531474150400",
+      "velocity": [
+        "-2255/4036",
+        "-71/164"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "-2/55",
+        "-2/71"
+      ],
+      "factor_mass": "1730007488459157478199800853/4051545022517062948300800",
+      "velocity": [
+        "2255/4036",
+        "71/164"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "20/73",
+        "1/22"
+      ],
+      "factor_mass": "15265104284548332537671639/115009125828662527387200",
+      "velocity": [
+        "730/1067",
+        "2/17"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "20/73",
+        "1/22"
+      ],
+      "factor_mass": "5350009591587093362111297/38336375276220842462400",
+      "velocity": [
+        "-730/1067",
+        "-2/17"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "-20/73",
+        "1/22"
+      ],
+      "factor_mass": "16617801482831017147758889/115009125828662527387200",
+      "velocity": [
+        "-730/1067",
+        "2/17"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "-20/73",
+        "1/22"
+      ],
+      "factor_mass": "1868737314002983416694089/12778791758740280820800",
+      "velocity": [
+        "730/1067",
+        "-2/17"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "20/73",
+        "-1/22"
+      ],
+      "factor_mass": "1868737314002983416694089/12778791758740280820800",
+      "velocity": [
+        "730/1067",
+        "-2/17"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "20/73",
+        "-1/22"
+      ],
+      "factor_mass": "16617801482831017147758889/115009125828662527387200",
+      "velocity": [
+        "-730/1067",
+        "2/17"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "-20/73",
+        "-1/22"
+      ],
+      "factor_mass": "5350009591587093362111297/38336375276220842462400",
+      "velocity": [
+        "-730/1067",
+        "-2/17"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "-20/73",
+        "-1/22"
+      ],
+      "factor_mass": "15265104284548332537671639/115009125828662527387200",
+      "velocity": [
+        "730/1067",
+        "2/17"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "10/37",
+        "10/37"
+      ],
+      "factor_mass": "5157300758170120447852931/69164347204024836814336",
+      "velocity": [
+        "37/76",
+        "37/76"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "10/37",
+        "10/37"
+      ],
+      "factor_mass": "39510801920100194772461119/477417617868490024028160",
+      "velocity": [
+        "-37/76",
+        "-37/76"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "-10/37",
+        "10/37"
+      ],
+      "factor_mass": "150925351030534205729808287/1432252853605470072084480",
+      "velocity": [
+        "-37/76",
+        "37/76"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "-10/37",
+        "10/37"
+      ],
+      "factor_mass": "307089033087412723567714213/3112395624181117656645120",
+      "velocity": [
+        "37/76",
+        "-37/76"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "10/37",
+        "-10/37"
+      ],
+      "factor_mass": "307089033087412723567714213/3112395624181117656645120",
+      "velocity": [
+        "37/76",
+        "-37/76"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "10/37",
+        "-10/37"
+      ],
+      "factor_mass": "150925351030534205729808287/1432252853605470072084480",
+      "velocity": [
+        "-37/76",
+        "37/76"
+      ]
+    },
+    {
+      "branch": 1,
+      "carrier": [
+        "-10/37",
+        "-10/37"
+      ],
+      "factor_mass": "39510801920100194772461119/477417617868490024028160",
+      "velocity": [
+        "-37/76",
+        "-37/76"
+      ]
+    },
+    {
+      "branch": -1,
+      "carrier": [
+        "-10/37",
+        "-10/37"
+      ],
+      "factor_mass": "5157300758170120447852931/69164347204024836814336",
+      "velocity": [
+        "37/76",
+        "37/76"
+      ]
+    }
+  ],
+  "scope": "finite exact native identities and constructed witnesses; no phase-grid inference of all-scale claims or physical validation",
+  "source_blobs": {
+    "02-relational-response/NATIVE_ADAPTIVE_INTERACTION_GEOMETRY.md": "bf0a34320b3ba2f4a4616b49a6c8bda884149595",
+    "02-relational-response/NATIVE_CURVATURE_OBSERVER_R36.md": "715e54270950f02c8600ccf1c696770da5cfd029",
+    "02-relational-response/NATIVE_ECHO_CLOCK_R39.md": "d6961aa1148afb9bb70932b69ebc5bd4144dfd9e",
+    "02-relational-response/NATIVE_PACKET_FLIGHT_R37.md": "a4b1c4bd0453233860344b345ccb7cf529149c40",
+    "02-relational-response/NATIVE_RECOGNITION_INDUCED_GEOMETRY.md": "6ba5ee9abffb25d1b21e0743d2f0bbdcc667e63c",
+    "02-relational-response/NATIVE_SIGNED_ENVELOPE_R35.md": "8276c1f95d540eb30afcf9ea8cd83cb75dc49ab0",
+    "02-relational-response/NATIVE_UNIVERSAL_SIGNAL_CONE_R38.md": "212eab3688c7e1b3ac6c2dd834201c1e1fe08597",
+    "04-operator-evolution/R17_NATIVE_INPUT.json": "f81b6dac7fcc751edab20f5c379aaa8086a41028",
+    "04-operator-evolution/R35_VERIFICATION.json": "cd0a3f2d0e1c738a736f2bd1ec1591dcee7aed7f",
+    "04-operator-evolution/gpic-phase/verify.py": "589d2391112d3bf4b26548f77f70a32d8ee43ff2",
+    "04-operator-evolution/native_signed_envelope.cjs": "25595f56da260b349e078f2753d06d43c2780afa"
+  },
+  "theorem": "GPIC-P8"
+}
