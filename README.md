@@ -8,6 +8,31 @@
 > **Connect the evidence:** [Complete public repository map](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/PUBLIC_REPOSITORY_MAP.md) · [Canonical mathematical foundations — Publications](https://github.com/Monty-Dabas/Publications) · [AI-assisted review and reproduction guide](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/AI_RESEARCH_GUIDE.md) · [Measured SDK adoption audit](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/sdk/APPLICATION_MIGRATION_AUDIT.md). If you arrived through a single clone, use the map to locate the other representations and trace the actual implementation and source revision; run the relevant checks where possible. Keep each domain's evidence and limits intact. A shared framework does not mean every implementation already uses the SDK, or that a software replay validates every physical claim. Existing [rights and notices](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/PATENT_NOTICE.md) remain unchanged.
 <!-- shared-recognition-entry:end -->
 
+## Run the physics equations — public SDK and independent experimentation
+
+**2 January 2027:** the shared SDK now includes 13 executable physics examples and the CRM-1 common representation mapping interface. Both are merged in Recognition-Kernel-Framework after **32/32 successful workflows each** ([physics PR #78](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/78), [mapping PR #79](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/79)). The complete merged SDK suite passes 27/27 tests in normal and optimized Python. The computational fixtures are not laboratory certificates.
+
+**[Download the verified public SDK source (ZIP)](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/archive/6a89e20c1f1ae92b03ac130eb2bf08151b14f953.zip)** · [Full equation/assumption table and source proofs](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/6a89e20c1f1ae92b03ac130eb2bf08151b14f953/sdk/PHYSICS_EXAMPLES.md) · [CRM-1 mapping and experiment guide](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/6a89e20c1f1ae92b03ac130eb2bf08151b14f953/sdk/REPRESENTATION_MAPPING.md).
+
+Run from the **central Recognition-Kernel-Framework checkout**, not this derivations-only checkout (Python 3.12, no runtime dependencies):
+
+```sh
+git clone https://github.com/Monty-Dabas/Recognition-Kernel-Framework.git
+cd Recognition-Kernel-Framework
+git checkout --detach 6a89e20c1f1ae92b03ac130eb2bf08151b14f953
+git rev-parse HEAD
+python3.12 -B -m recognition_sdk.physics_examples --list
+python3.12 -B -m recognition_sdk.physics_examples
+python3.12 -B -m recognition_sdk.physics_examples --example general-relativity --example einstein-maxwell --json
+python3.12 -OB -m unittest discover -s sdk -p 'test_*.py'
+python3.12 -B -m recognition_sdk.representation_mapping --demo
+```
+
+The examples cover special relativity, vacuum Einstein equations, Einstein–Maxwell electrovac, observer curvature, native paired-field dynamics, causal dispersion, phase evolution, a selected Wheeler–DeWitt vacuum model, vacuum Maxwell wave equations, thermodynamic Maxwell reciprocity, first-law energy balance, selected free compact Yang–Mills rates and R46 resistor ladders. Each includes an adverse control. CRM-1 maps declared theorem predicates through explicit calibrated feature bridges, plans observations and compares held-out predictions with separately supplied evidence. It does not infer new physical laws or prove arbitrary theorems.
+
+**Independent laboratories and physicists are invited to reproduce and challenge these results with their own experiments or observational data.** For example, the [R46 resistor ladder](02-relational-response/NATIVE_RETURN_PORT_R46.md) has a proposed low-voltage DC experiment with ideal 2 V input and predicted current of 78/83 mA for the specified component values ([full component values and measurement protocol](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/6a89e20c1f1ae92b03ac130eb2bf08151b14f953/sdk/REPRESENTATION_MAPPING.md#a-concrete-independent-experiment-design)). Record actual input and component measurements, calibration, units, uncertainty, held-out current and independent comparator. For other equations, follow their specific physical hypotheses and instrument/data requirements. Report confirming, adverse or inconclusive results, including the exact revision and protocol, through [Issues](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/issues) or pull requests. Code and CI checks establish the stated finite model/residual checks, not empirical validation or universal physical flatness. Existing source proofs, certificates and [rights notices](PATENT_NOTICE.md) remain unchanged.
+
+
 **30 December archival update — [Zenodo cross-repository source supplement](https://doi.org/10.5281/zenodo.25800958).** Includes the exact changed files from merged GPIC-P10 PR #44 at its pinned head, preserving the stated carrier hypotheses, proof and certificate; physical calibration remains distinct.
 
 <!-- latest-research-navigation:start -->
